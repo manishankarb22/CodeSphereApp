@@ -32,6 +32,24 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+.env.production
+.env.development
+.env.staging
+
+# Security files
+config/secrets/
+*.key
+*.pem
+*.crt
+*.p12
+*.p8
+*.mobileprovision
+
+# API Keys and sensitive data
+api-keys.json
+secrets.json
+config/sensitive/
 
 # typescript
 *.tsbuildinfo

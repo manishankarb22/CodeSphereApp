@@ -1,0 +1,63 @@
+[dotenv@17.2.2] injecting env (13) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+✅ Secure configuration initialized successfully
+🔧 Environment: development
+🔐 Security features enabled
+📋 Configuration (sanitized):
+{
+  "server": {
+    "port": "5000",
+    "nodeEnv": "development",
+    "isProduction": false
+  },
+  "database": {
+    "uri": "mongodb://localhost:27017/codesperhee",
+    "options": {
+      "useNewUrlParser": true,
+      "useUnifiedTopology": true,
+      "maxPoolSize": 10,
+      "serverSelectionTimeoutMS": 5000,
+      "socketTimeoutMS": 45000
+    }
+  },
+  "jwt": {
+    "secret": "[HIDDEN]",
+    "expiresIn": "24h",
+    "issuer": "codesperhee",
+    "algorithm": "HS256"
+  },
+  "email": {
+    "user": "manieerr@gmail.com",
+    "pass": "[HIDDEN]",
+    "service": "gmail",
+    "otpExpiryMinutes": 10
+  },
+  "nvidia": {
+    "apiKey": "[HIDDEN]",
+    "baseUrl": "https://integrate.api.nvidia.com/v1",
+    "defaultModel": "nvidia/llama-3.1-nemotron-70b-instruct",
+    "timeout": 60000,
+    "maxRetries": 3
+  },
+  "security": {
+    "rateLimitMax": 100,
+    "rateLimitWindowMs": 900000,
+    "allowedOrigins": [
+      "http://localhost:3000",
+      "http://127.0.0.1:3000",
+      "http://172.7.37.0:3000"
+    ],
+    "bcryptRounds": 12,
+    "maxLoginAttempts": 5,
+    "lockoutDuration": 900000
+  }
+}
+[dotenv@17.2.2] injecting env (0) from .env -- tip: 📡 observe env with Radar: https://dotenvx.com/radar
+[dotenv@17.2.2] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+🎯 Progress Tracking Service initialized
+Codesperhee backend server running on port 5000
+Health check: http://localhost:5000/health
+Mobile access: http://172.7.37.0:5000/health
+MongoDB connected successfully
+Email server is ready to send messages
